@@ -44,7 +44,7 @@ def fetch_indicator(indicator, countries, start=START_YEAR, end=END_YEAR):
         end=end,
         per_page=PER_PAGE,
     )
-    response = requests.get(url, timeout=30)
+    response = requests.get(url, timeout=120)
     response.raise_for_status()
     data = response.json()
 
