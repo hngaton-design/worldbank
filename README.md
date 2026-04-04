@@ -16,7 +16,7 @@ pip install requests pandas tqdm python-dotenv openpyxl
 ## Setup
 
 1. Clone or download the repository.
-2. Create a `.env` file in the root folder based on `.env.example`. Example:
+2. Create a `.env` file in the root folder based on `.env .newest`. Or just remove the .newest after cloning. Change the entries to whatever you might need. Obtain the indicators from World Bank. Example:
 
 ```env
 COUNTRIES={"USA": "United States","COL": "Colombia","CAN": "Canada"}
