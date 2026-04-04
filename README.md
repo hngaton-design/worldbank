@@ -1,16 +1,8 @@
 # World Bank Data Downloader
 
-This Python script downloads World Bank indicators for multiple countries and saves them in a **wide-format Excel file** ready for analysis and visualization.
+This will be the scraper that we will use for our research in Stat 136. 
 
-## Features
-
-* Fetches multiple indicators for multiple countries.
-* Supports configurable start and end years.
-* Generates a **single Excel sheet** with:
-
-  * **Rows = years**
-  * **Columns = indicator\_country** (e.g., `GDP_per_capita_USD_USA`)
-* Fully configurable via `.env` file.
+Special thanks to @nayrugodness for the code! We did some modification with the help of _______ Jonas.
 
 ## Requirements
 
@@ -104,4 +96,4 @@ This file (`indicator_codes.md`) contains the list of indicator codes and what t
 
 MIT License
 
-## Build by Nayru Alexandra Ramirez Molano, ChatGPT and Gemini IA
+## Built by Nayru Alexandra Ramirez Molano, ChatGPT and Gemini IA
